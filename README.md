@@ -111,8 +111,8 @@ upper_boundary = higher_q + 1.5 * iqr
 lower_boundary = lower_q - 1.5 * iqr
 ```
 
-**c) Create a DataFrame without the Outliers**
-To exclude values below the lower boundary and values above the upper boundary
+**c) Create a DataFrame without the Outliers**  
+*To exclude values below the lower boundary and values above the upper boundary*
 ```python
 df_filtered = df[(df["UN_Estimate"] < upper_boundary) & (df["UN_Estimate"] > lower_boundary)]
 ```

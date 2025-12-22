@@ -60,29 +60,35 @@ This is a selection of operations used in the project.
 df.groupby("UN_Region")["IMF_Estimate"].median().sort_values()  
 ```
 <img width="325" height="286" alt="image" src="https://github.com/user-attachments/assets/d3dce2af-783d-413e-b864-de07b2356e3b" />
+<br> <br>
 
 **2. Top 5 Countries/Territories by IMF Estimate**
 ```python
 df.nlargest(5,"WorldBank_Estimate")
 ```
 <img width="944" height="201" alt="image" src="https://github.com/user-attachments/assets/3d0d9b55-09c3-4080-9ff3-0385907be4f2" />
+<br> <br>
 
 **3. Average of World Bank and UN Estimates**
 ```python
 df['avg_worldbank_un'] = df[['WorldBank_Estimate', 'UN_Estimate']].mean(axis=1)
 ```
+<img width="1075" height="217" alt="image" src="https://github.com/user-attachments/assets/47c40226-6308-453f-b437-eab74bac1ad7" />
+<br> <br>
 
 **4. Count of Missing Values Across Columns**
 ```python
 df.isnull().sum()
 ```
 <img width="209" height="324" alt="image" src="https://github.com/user-attachments/assets/f20b0a13-c46e-4b96-9860-034a66071c31" />
+<br> <br>
 
 **5. Replace Missing Values with Average of World Bank and UN Estimates**
 ```python
 df["IMF_Estimate"] = df["IMF_Estimate"].fillna(df['avg_worldbank_un'])
 ```
 <img width="1047" height="190" alt="image" src="https://github.com/user-attachments/assets/662fb769-f6e9-4279-adf6-e18b0b4f06c7" />
+<br> <br>
 
 **6. Removing Outliers**
 
@@ -92,8 +98,9 @@ sns.boxplot(x=df["UN_Estimate"])
 plt.show()
 ```
 <img width="519" height="430" alt="image" src="https://github.com/user-attachments/assets/0a93bf50-2c57-4313-a4c8-1241bc7d8e5c" />
+<br> <br>
 
-**b) Calculate Interquartile Range (IQR), Upper Boundary and Lower Boundary
+**b) Calculate Interquartile Range (IQR), Upper Boundary and Lower Boundary**
 ```python
 lower_q = df["UN_Estimate"].quantile(0.25)
 higher_q = df["UN_Estimate"].quantile(0.75)
@@ -103,13 +110,15 @@ iqr = higher_q - lower_q
 upper_boundary = higher_q + 1.5 * iqr
 lower_boundary = lower_q - 1.5 * iqr
 ```
+
 **c) Create a DataFrame without the Outliers**
 To exclude values below the lower boundary and values above the upper boundary
 ```python
 df_filtered = df[(df["UN_Estimate"] < upper_boundary) & (df["UN_Estimate"] > lower_boundary)]
 ```
 
-#### 📊 Key Visualisations
+---
+### 📊 Key Visualisations
 
 **1. Histograms for IMF, UN and World Bank GDP Estimates**
 ```python

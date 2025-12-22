@@ -4,11 +4,11 @@
 This project explores global GDP per capita data using Python. The analysis focuses on handling missing values, detecting outliers and visualising economic patterns across regions. The aim of this project was to perform exploratory data analysis (EDA), clean and standardise inconsistent data, handle missing values using statistical methods, detect and remove outliers and visualise distributions, correlations and regional comparisons.
 
 ### 🎯 Key Skills Demonstrated:
-`exploratory data analysis` &nbsp; `data cleaning` &nbsp; `handling missing values` &nbsp; `outlier detection` &nbsp; `statistical analysis` &nbsp; `data visualisation` &nbsp; `pandas` &nbsp; `numpy` &nbsp; `matplotlib` &nbsp; `seaborn` &nbsp; `python`
+`exploratory data analysis` &nbsp; `data cleaning` &nbsp; `handling missing values` &nbsp; `outlier detection` &nbsp; `statistical analysis` &nbsp; `data visualisation` &nbsp; `pandas` &nbsp; `NumPy` &nbsp; `matplotlib` &nbsp; `seaborn` &nbsp; `python`
 
 ### 🧰 Tools & Libraries
 - **Language:** Python
-- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Libraries:** pandas, NumPy, Matplotlib, Seaborn
 - **Platform:** Jupyter Notebook, Google Colab
 
 ---
